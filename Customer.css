@@ -1,0 +1,40 @@
+h1{
+    font-size: 3rem;
+    color: #183866;
+}
+p{
+    font-size: 1.2rem;
+    color: darkgray;
+}
+
+.navbar-brand{
+    color: #183866 ;
+    font-weight: bold;
+    /* background-color: #183866; */
+}
+
+.btn{
+    font-size: 1rem;
+    width: 80px;
+    /* color: #183866; */
+
+}
+
+.fa-magnifying-glass{
+    color:darkgrey;
+    margin-top: 12px;
+}
+
+.fa-cart-shopping{
+    margin-top: 12px;
+}
+
+.searchpad{
+    padding-left: 30px;
+}
+
+#cartArray{
+    right: 40px;
+    bottom: 2px;
+}
+

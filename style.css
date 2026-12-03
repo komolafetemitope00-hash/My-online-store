@@ -1,0 +1,36 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #102b50;
+    padding: 18px;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 5px !important;
+}
+
+.form-control {
+    padding: 12px;
+    text-align:left;
+}
+
+.btn-primary, .btns {
+    background-color: #1456a0 !important;
+    border: none;
+    padding: 12px;
+    color: #f4f6f9 !important;
+}
+
+.btn-primary:hover, .btns:hover {
+    background-color: #0c3b73 !important;
+}
